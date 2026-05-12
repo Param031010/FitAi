@@ -19,12 +19,12 @@ console.log('Environment check:', {
 const GROQ_API_KEY = 
     (typeof window !== 'undefined' && window.FitAiConfig && window.FitAiConfig.apiKeys && window.FitAiConfig.apiKeys.groq) || 
     (typeof window !== 'undefined' && window.__env && window.__env.GROQ_API_KEY) ||
-    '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'; // Fallback for debugging only
+    null; // Set via environment variables
 
 const SERPER_API_KEY = 
     (typeof window !== 'undefined' && window.FitAiConfig && window.FitAiConfig.apiKeys && window.FitAiConfig.apiKeys.serper) || 
     (typeof window !== 'undefined' && window.__env && window.__env.SERPER_API_KEY) ||
-    'bead06c1090f8b45c3aabced3c5f723d5c5c3148'; // Fallback for debugging only
+    null; // Set via environment variables
 
 // DOM elements
 const fileUpload = document.getElementById('pdf-upload');

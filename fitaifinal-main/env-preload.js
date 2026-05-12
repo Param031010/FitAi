@@ -9,12 +9,13 @@
   
   // Create a global ENV object to store environment variables if not already exists
   window.ENV = window.ENV || {};
-    // For local development, you can manually set variables here
+  // For local development, you can manually set variables here
   // WARNING: Do not commit actual API keys to this file!
   const devVariables = {
-    // For development only, use placeholder values    TOMTOM_API_KEY: "JXPnqva3lZanMKstFTttkppZnHor4IXr",
-    SERPER_API_KEY: "67c090a334109db4480037614dbb1c635f29ad83",
-    GROQ_API_KEY: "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",
+    // For development only, use placeholder values
+    TOMTOM_API_KEY: "",
+    SERPER_API_KEY: "",
+    GROQ_API_KEY: "",
     YOUTUBE_API_KEY: "" // Add your YouTube API key here for development
   };
   

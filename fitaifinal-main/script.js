@@ -37,7 +37,7 @@ document.addEventListener('DOMContentLoaded', function() {
     const GROQ_API_KEY = 
         (typeof window !== 'undefined' && window.FitAiConfig && window.FitAiConfig.apiKeys && window.FitAiConfig.apiKeys.groq) || 
         (typeof window !== 'undefined' && window.__env && window.__env.GROQ_API_KEY) ||
-        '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'; // Fallback for debugging only
+        null; // Set via environment variables
         
     console.log('Using GROQ_API_KEY:', GROQ_API_KEY ? 'Key available (not showing for security)' : 'No key available');
     
